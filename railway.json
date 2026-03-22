@@ -1,0 +1,5 @@
+{
+  "deploy": {
+    "image": "lscr.io/linuxserver/bookstack:latest"
+  }
+}
